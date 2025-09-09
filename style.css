@@ -1,0 +1,57 @@
+nav{
+    color: rgb(118, 94, 141);
+    background-color: aqua;
+    padding: 20px;
+    font-size: 50px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+
+}
+a{
+    text-decoration: none;
+    padding: 20px;
+}
+a:hover{
+    color:rgb(219, 1, 183);
+    background-color: rgb(187, 218, 11);
+}
+body{
+    background-image:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),url(download.jpg) ;
+text-align: center;
+}
+
+P{font-size: 40px;
+    color: rgb(224, 110, 16);
+   background-color: white; 
+    margin-top: 200px;
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+form{
+    padding: 50px;
+    margin: 400px;
+    background-color: royalblue;
+    width: 200px;
+    margin-left: 700px;
+    
+}
+img{
+    height: 300px;
+    width: 300px;
+    padding: 30px;
+    margin-left: 100px;
+  
+}
+button {
+     border-radius:200px ;
+     margin: 40px;
+     padding: 30px;
+     font-size: 40px;
+     color: rgb(255, 39, 39);
+     background-color: royalblue;
+}
+h1{
+    color: yellow;
+    font-size: 40px;
+}
